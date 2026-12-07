@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Pedidos Amorosos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+    <header class="cabecalho">
+      <div class="simbolo">♥</div>
+      <span class="sobre">SISTEMA DE PEDIDOS AMOROSOS</span>
+      <h1>Uma pergunta especial</h1>
+      <p>Algumas palavras podem marcar uma vida inteira.</p>
+    </header>
+    <section class="painel" id="formulario">
+      <span class="tag">VERSÃO 1.0</span>
+      <h2>Pedido de casamento</h2>
+      <p>Informe o nome de quem receberá o pedido.</p>
+      <form id="pedido-form">
+        <label for="nome">Nome</label>
+        <input id="nome" type="text" maxlength="80" placeholder="Digite o nome da pessoa" required>
+        <button id="gerar-btn" type="submit">Criar pedido ♥</button>
+      </form>
+      <p id="aviso" class="aviso" role="status"></p>
+    </section>
+    <section class="painel pedido oculto" id="resultado">
+      <span class="tag">COM CARINHO</span>
+      <div class="coracao">♡</div>
+      <p id="frase" class="frase"></p>
+      <div class="botoes">
+        <button class="sim" id="sim-btn" type="button">SIM ♥</button>
+        <button class="nao" id="nao-btn" type="button">NÃO</button>
+      </div>
+      <p id="mensagem" class="mensagem" role="status"></p>
+      <button class="voltar" id="voltar-btn" type="button">Voltar</button>
+    </section>
+    <footer>Projeto Sistema de Pedidos Amorosos · Versão 1.0</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
