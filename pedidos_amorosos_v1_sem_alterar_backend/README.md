@@ -1,4 +1,4 @@
-# Sistema de Pedidos Amorosos — versão 1.0
+# Sistema de Pedidos Amorosos Para pessoas super Tímidas — versão 1.0
 
 ## Backend original preservado
 Os arquivos `main.py`, `utills.py` e `service.py` foram mantidos com o código original fornecido. A integração web foi colocada em `api.py`, um arquivo separado.
